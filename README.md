@@ -7,9 +7,10 @@
 **Duración:** ~38 min  
 **Emisión original:** 07-11-2023  
 
-## Enlace original en RTVE Play
+## Enlaces
 
-[https://www.rtve.es/play/videos/alter-ego-la-inteligencia-invisible/2023-humanos-maquinas/6999053/](https://www.rtve.es/play/videos/alter-ego-la-inteligencia-invisible/2023-humanos-maquinas/6999053/)
+- **RTVE Play:** [https://www.rtve.es/play/videos/alter-ego-la-inteligencia-invisible/2023-humanos-maquinas/6999053/](https://www.rtve.es/play/videos/alter-ego-la-inteligencia-invisible/2023-humanos-maquinas/6999053/)
+- **YouTube (RTVE Play):** [https://www.youtube.com/watch?v=Em3vMiTRzIw](https://www.youtube.com/watch?v=Em3vMiTRzIw)
 
 ## Descripción
 
